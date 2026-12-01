@@ -16,7 +16,7 @@ Break Through Tech programs, starting with AI Studio, use GitHub so that:
 ## Organization Participation Guidelines
 - **Only Break Through Tech Fellows, Coaches, Challenge Advisors, volunteer mentors, staff members and other folks affiliated with Break Through Tech programs should participate here.** If you're not part of one of our programs, please refrain from participating directly. To join us, [visit our website to learn more](http://breakthroughtech.org).
 - **If you're here, we want to know who you are!** Please set your display name to match the name you use in our programs, and use a recognizable profile photo, not the default GitHub icon.
-- **All material shared in public repos is shared open source via the Apache 2.0 license.** 
+- **Most material shared in public repos is shared open source via the Apache 2.0 license, however licensing may apply. Please carefully review each repository's README before attempting to fork, copy or share its contents.** 
 
 ## Who's who
 
