@@ -1,4 +1,4 @@
-# Contributing Guide for  Members
+# Contributing Guide
 
 **Welcome to the Break Through Tech GitHub Organization!**
 
@@ -20,6 +20,7 @@ This guide covers how to work here, how to be a good teammate, and what to do wh
 4. **Open a pull request when you're ready to add your work to `main`.** Write a short description: what you changed and why.
 5. **Ask for a review.** Request a teammate to review (or your coach for bigger changes). You're technically able to merge your own pull request, but getting a second set of eyes is how professional teams work, and it's a great habit to show employers.
 6. **Document as you go.** At the end, your team fills in the project write-up. This is your portfolio piece.
+7. **Build your GitHub Knowledge** Review some of the resources [here](https://docs.github.com/en) if you are new to GitHub or need a refresher on how best to collaborate on open source projects.
 
 ## Repo security and visibility
 
